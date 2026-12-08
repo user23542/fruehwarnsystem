@@ -1,27 +1,28 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-08T18:09:42Z",
+  "checkedAt": "2026-12-08T18:09:44Z",
   "runStatus": "completed",
   "checkedCount": 17,
-  "changedCount": 0,
-  "errorCount": 2,
+  "changedCount": 5,
+  "errorCount": 3,
   "sources": [
     {
       "id": "s_eu",
       "title": "Bericht über die Rechtsstaatlichkeit 2026",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/rule-law/annual-rule-law-cycle/2026-rule-law-report_de",
-      "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
+      "status": "error",
+      "checkedAt": "2026-12-08T18:09:44Z",
       "lastSuccess": "2026-11-08T18:09:42Z",
-      "fingerprint": "89b9cb80d44498a3049e4078c27abe5bfa8d81a2b020813c291ac24d801b66b4"
+      "fingerprint": "89b9cb80d44498a3049e4078c27abe5bfa8d81a2b020813c291ac24d801b66b4",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "s_fh",
       "title": "Freedom in the World 2026: Germany",
       "url": "https://freedomhouse.org/country/germany/freedom-world/2026",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "3df893e901631801d339179e1047c9176fa44330d212d0f0312ff99247ffc15c"
     },
     {
@@ -29,8 +30,8 @@
       "title": "Endgültiges Ergebnis der Abgeordnetenhauswahl 2026",
       "url": "https://www.berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1723954.php",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "c146b880ef64add7f1d8c5b20d8af8d0c967da655ccf65cd690670212b5cea59"
     },
     {
@@ -38,7 +39,7 @@
       "title": "Stand der Berliner Koalitionsverhandlungen",
       "url": "https://spd.berlin/magazin/aktuelles/stand-der-gespraeche/",
       "status": "error",
-      "checkedAt": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
       "lastSuccess": null,
       "fingerprint": null,
       "error": "HTTP Error 403: Forbidden"
@@ -48,7 +49,7 @@
       "title": "Gesetz über die Selbstbestimmung in Bezug auf den Geschlechtseintrag",
       "url": "https://www.gesetze-im-internet.de/sbgg/BJNR0CE0B0024.html",
       "status": "error",
-      "checkedAt": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
       "lastSuccess": null,
       "fingerprint": null,
       "error": "<urlopen error timed out>"
@@ -58,8 +59,8 @@
       "title": "Rainbow Map 2026",
       "url": "https://www.ilga-europe.org/report/rainbow-map-2026/",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "df03c90a9e3f09bbb87b3c1357d5007f6fcd80e4b7c8a8e82f1be237103aa13f"
     },
     {
@@ -67,35 +68,35 @@
       "title": "Q&A: Psychotherapeutische Versorgung nach dem GKV-BStabG",
       "url": "https://www.bptk.de/neuigkeiten/q-and-a-psychotherapeutische-versorgung-nach-dem-gkv-b-stab-g/",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
-      "fingerprint": "e57fa33d39aee666ef105677775f8461d537c40bfe40777a689acfebe1c8d51e"
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
+      "fingerprint": "919b226de3328b1a4e8b83002fd15b4d034e8356a3340f3a1659fe6a61ba9c87"
     },
     {
       "id": "s_bptk_oct",
       "title": "Q&A nach Korrekturen am GKV-BStabG",
       "url": "https://www.bptk.de/neuigkeiten/qanda-zur-psychotherapeutischen-versorgung-nach-korrekturen-am-gkv-b-stab-g/",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
-      "fingerprint": "b25fa049d6deeb68bb15334cc84d449eba79c7a16523302dc26b7ccf050eac32"
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
+      "fingerprint": "ab06507c9b6484a075854576b819edfb3d388918a25b557fad1dae4f96d1efcc"
     },
     {
       "id": "s_vdek",
       "title": "Wartezeiten in der Psychotherapie: Analyse",
       "url": "https://www.vdek.com/presse/pressemitteilungen/2026/wartezeiten-psychotherapie-akutbehandlung.html",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
-      "fingerprint": "fdf6c353a8ae3994d4a78971f10cc693cb2cf86aa82f5dd2005359c8e3ae07b7"
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
+      "fingerprint": "730b2115a3c1a8040eb70280f92bb8c1127954ffba9c755a4a240d955c48faff"
     },
     {
       "id": "s_bka",
       "title": "Fallzahlen politisch motivierter Kriminalität 2025",
       "url": "https://www.bundesregierung.de/breg-de/aktuelles/politisch-motivierte-kriminalitaet-2025-2438542",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "0f96cd30ec5a7f5afde71dd9fa0a2283f289febe187db4f6190b5957edae74a6"
     },
     {
@@ -103,8 +104,8 @@
       "title": "PKS und politisch motivierte Kriminalität Berlin 2025",
       "url": "https://www.berlin.de/sen/inneres/presse/pressemitteilungen/2026/pressemitteilung.1651060.php",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "966c779793df00fd947b4561f6f994f632cd0960a1df391eed4a0dc365358d89"
     },
     {
@@ -112,8 +113,8 @@
       "title": "Rassistische und rechte Gewalt in Berlin 2025",
       "url": "https://www.reachoutberlin.de/de/Aktuelles/Ver%C3%B6ffentlichungen/",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "e05641b9903d1ad10f0ee5c118bcd67d4a18ea2e22f9836bdb8c0f616533f1e6"
     },
     {
@@ -121,8 +122,8 @@
       "title": "Jahresbericht 2025",
       "url": "https://www.datenschutz-berlin.de/jahresbericht-2025/",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "ada00f16f2838675875710d13f9911c4e6d8ee7ed4b95abb76c0091ab3cf432b"
     },
     {
@@ -130,8 +131,8 @@
       "title": "Wohnungsmarktbericht 2025",
       "url": "https://www.ibb.de/de/ueber-uns/presse/ibb-wohnungsmarktbericht-2025-stagnierende-angebotsmieten-moderate-bestandsmieten-und-ansehnliche-neubaubilanz.html",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "1abdfbe49d54d44397e29c3521b81b634ceeac29c8b96aaf19598f66a61a24ec"
     },
     {
@@ -139,8 +140,8 @@
       "title": "Armutsgefährdung 2025 (EU-SILC)",
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_039_63.html",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "a5835112e4b8c75aafb8ba45e1f6490cc9bc0e49faeed430e720b92d786e26ef"
     },
     {
@@ -148,12 +149,54 @@
       "title": "Residence rights when living abroad in the EU",
       "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/",
       "status": "ok",
-      "checkedAt": "2026-11-08T18:09:42Z",
-      "lastSuccess": "2026-11-08T18:09:42Z",
+      "checkedAt": "2026-12-08T18:09:44Z",
+      "lastSuccess": "2026-12-08T18:09:44Z",
       "fingerprint": "80a1f504005082af90dfa5342caa57500bdbf9d7f1c4ceb15c8c22217fd08d53"
     }
   ],
   "events": [
+    {
+      "kind": "error",
+      "detectedAt": "2026-12-08",
+      "title": "Bericht über die Rechtsstaatlichkeit 2026",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/rule-law/annual-rule-law-cycle/2026-rule-law-report_de",
+      "note": "Die Quelle war bei dieser technischen Prüfung nicht erreichbar. Das ist kein inhaltlicher Lageindikator."
+    },
+    {
+      "kind": "change",
+      "detectedAt": "2026-12-08",
+      "title": "Q&A: Psychotherapeutische Versorgung nach dem GKV-BStabG",
+      "url": "https://www.bptk.de/neuigkeiten/q-and-a-psychotherapeutische-versorgung-nach-dem-gkv-b-stab-g/",
+      "note": "Inhalt der beobachteten Webseite hat sich geändert. Grund und Bedeutung sind noch nicht redaktionell geprüft."
+    },
+    {
+      "kind": "change",
+      "detectedAt": "2026-12-08",
+      "title": "Q&A nach Korrekturen am GKV-BStabG",
+      "url": "https://www.bptk.de/neuigkeiten/qanda-zur-psychotherapeutischen-versorgung-nach-korrekturen-am-gkv-b-stab-g/",
+      "note": "Inhalt der beobachteten Webseite hat sich geändert. Grund und Bedeutung sind noch nicht redaktionell geprüft."
+    },
+    {
+      "kind": "change",
+      "detectedAt": "2026-12-08",
+      "title": "Wartezeiten in der Psychotherapie: Analyse",
+      "url": "https://www.vdek.com/presse/pressemitteilungen/2026/wartezeiten-psychotherapie-akutbehandlung.html",
+      "note": "Inhalt der beobachteten Webseite hat sich geändert. Grund und Bedeutung sind noch nicht redaktionell geprüft."
+    },
+    {
+      "kind": "change",
+      "detectedAt": "2026-12-08",
+      "title": "„5 Jahre Klimabeschluss des Bundesverfassungsgerichts: Klimaschutz zwischen Wunsch und Wirklichkeit“ – eine Diskussion beim „Forum W“ im Bundestag",
+      "url": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261201-forum-w-1239234",
+      "note": "Neuer thematisch passender Bundestag-RSS-Eintrag. Die tatsächliche Relevanz ist noch nicht geprüft."
+    },
+    {
+      "kind": "change",
+      "detectedAt": "2026-12-08",
+      "title": "Wochenzeitung „Das Parlament“: CDU-Haushaltspolitiker Gutting lehnt weitere Steuererhöhungen ab",
+      "url": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261126-vorab-gutting-1238476",
+      "note": "Neuer thematisch passender Bundestag-RSS-Eintrag. Die tatsächliche Relevanz ist noch nicht geprüft."
+    },
     {
       "kind": "error",
       "detectedAt": "2026-11-08",
@@ -170,6 +213,8 @@
     }
   ],
   "feedSeen": [
+    "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261201-forum-w-1239234",
+    "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261126-vorab-gutting-1238476",
     "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-261106-ubskm-1231568"
   ],
   "feedStatus": "ok",
